@@ -256,7 +256,7 @@ export const experiences: Experience[] = [
   {
     title: "Frontend Development Bootcamp Participant",
     kind: "training",
-    company: "Borntodev Academy",
+    company: "BorntoDev Academy",
     duration: "Jun 2024 – Sep 2024",
     description: [
       "Designed and developed a fully responsive web application as a Capstone Project, implementing best practices in UI/UX and leveraging tools like Tailwind CSS and React.",
@@ -267,7 +267,7 @@ export const experiences: Experience[] = [
   },  {
     title: "Backend Development Bootcamp Participant",
     kind: "training",
-    company: "Borntodev Academy",
+    company: "BorntoDev Academy",
     duration: "Jun 2024 – Sep 2024",
     description: [
       "Completed an intensive program focused on backend fundamentals, including Node.js, Express.js, and RESTful API development.",

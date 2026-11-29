@@ -245,7 +245,7 @@ export const experiences: Experience[] = [
   {
     title: "Independent Full-Stack Projects",
     kind: "work",
-    company: "Self-directed",
+    company: "Self-Directed",
     duration: "Sep 2024 – Present",
     description: [
       "Built ServiceOps Desk, a role-aware service operations workspace with server-enforced role-based access, tested state transitions and SLA tracking, using Next.js, TypeScript, PostgreSQL and Prisma.",
